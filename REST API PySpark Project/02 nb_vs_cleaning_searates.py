@@ -38,8 +38,7 @@ from datetime import datetime
 # COMMAND ----------
 
 # Define the directory and file pattern
-# directory = '/dbfs/mnt/data/project/kl_lct/vessel_schedules_2.0/searates_trial/zip_files_original/'
-directory = '/dbfs/mnt/data/project/kl_lct/vessel_schedule_2.0/searates_trial/zip_files_original/'
+directory = '{hidden}/vessel_schedule_2.0/searates_trial/zip_files_original/'
 current_date = datetime.now().strftime("%Y-%m-%d")
 #file_pattern = fr"trial_searates_ship_schedule_point_{current_date}*\.json"
 #file_pattern = fr"trial_searates_ship_schedule_point_2025-07-10_04-27-55.json"
@@ -263,7 +262,7 @@ final_df = final_df.rename(columns={
 
 # Save to CSV
 current_datetime = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
-output_path = f"/dbfs/mnt/data/project/kl_lct/vessel_schedules/searates/zip_files_final/trial_searates_ship_schedule_point_cleaned_{current_datetime}.csv"
+output_path = "{hidden}/vessel_schedules/searates/zip_files_final/trial_searates_ship_schedule_point_cleaned_{current_datetime}.csv"
 final_df.to_csv(output_path, index=False)
 
 # COMMAND ----------
@@ -279,7 +278,7 @@ final_df.to_csv(output_path, index=False)
 # COMMAND ----------
 
 # Define the directory and file pattern
-directory = "/dbfs/mnt/data/project/kl_lct/vessel_schedule_2.0/searates_trial/zip_files_original/trial_searates_ship_schedule_port_"
+directory = "{hidden}/vessel_schedule_2.0/searates_trial/zip_files_original/trial_searates_ship_schedule_port_"
 current_date = datetime.now().strftime("%Y-%m-%d")
 file_pattern = r"trial_searates_ship_schedule_port_{current_date}_*\.json"
 
@@ -462,7 +461,7 @@ final_df = final_df.rename(columns={
 
 # Save to CSV
 current_datetime = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
-output_path = f"/dbfs/mnt/data/project/kl_lct/vessel_schedules/searates/zip_files_final/trial_searates_ship_schedule_port_cleaned_{current_datetime}.csv"
+output_path = "{hidden}/trial_searates_ship_schedule_port_cleaned_{current_datetime}.csv"
 final_df.to_csv(output_path, index=False)
 
 # COMMAND ----------
@@ -478,7 +477,7 @@ final_df.to_csv(output_path, index=False)
 # COMMAND ----------
 
 # Define the directory and file pattern
-directory = "/dbfs/mnt/data/project/kl_lct/vessel_schedules/searates/zip_files_original/"
+directory = "{hidden}"
 current_date = datetime.now().strftime("%Y-%m-%d")
 file_pattern = r"trial_searates_ship_schedule_vessel_{current_date}_*\.json"
 
@@ -702,5 +701,5 @@ final_df = final_df.rename(columns={
 
 # Save to CSV
 current_datetime = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
-output_path = f"/dbfs/mnt/data/project/kl_lct/vessel_schedules/searates/zip_files_final/trial_searates_ship_schedule_vessel_cleaned_{current_datetime}.csv"
+output_path = "{hidden}/trial_searates_ship_schedule_vessel_cleaned_{current_datetime}.csv"
 final_df.to_csv(output_path, index=False)
