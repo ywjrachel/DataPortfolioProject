@@ -187,7 +187,7 @@ import json
 from datetime import datetime
 
 current_datetime = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
-json_path = f"/dbfs/mnt/data/project/kl_lct/vessel_schedules/searates/zip_files_original/trial_searates_ship_schedule_point_{current_datetime}.json"
+json_path = {hidden}/trial_searates_ship_schedule_point_{current_datetime}.json"
 
 with open(json_path, "w") as f:
     json.dump({"data": {"schedules": all_schedules}}, f, indent=2)
@@ -207,7 +207,7 @@ with open(json_path, "w") as f:
 
 api_url = "https://schedules.searates.com/api/v2/schedules/by-port" 
 headers = {
-    'X-API-KEY': 'K-58F0B6F6-4B75-4666-A729-70A28D226AF0',
+    'X-API-KEY': 'hidden',
     'Content-Type' : 'application/json'
 }
 
@@ -289,7 +289,7 @@ schedule_data = {
 
 # Save the by point data to a JSON file
 current_datetime = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
-json_path = f"/dbfs/mnt/data/project/kl_lct/vessel_schedules/searates/zip_files_original/trial_searates_ship_schedule_port_{current_datetime}.json"
+json_path = {hidden}/trial_searates_ship_schedule_port_{current_datetime}.json"
 
 with open(json_path, "w") as f:
     json.dump({"data": {"schedules": all_schedules}}, f, indent=2)
@@ -309,7 +309,7 @@ with open(json_path, "w") as f:
 
 api_url = "https://schedules.searates.com/api/v2/schedules/by-vessel" 
 headers = {
-    'X-API-KEY': 'K-58F0B6F6-4B75-4666-A729-70A28D226AF0',
+    'X-API-KEY': 'hidden',
     'Content-Type' : 'application/json'
 }
 
@@ -382,7 +382,7 @@ schedule_data = {
 
 # Save the by-vessel data to a JSON file
 current_datetime = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
-json_path = f"/dbfs/mnt/data/project/kl_lct/vessel_schedules/searates/zip_files_original/trial_searates_ship_schedule_vessel_{current_datetime}.json"
+json_path = {hidden}/trial_searates_ship_schedule_vessel_{current_datetime}.json"
 
 with open(json_path, "w") as f:
     json.dump({"data": {"schedules": all_schedules}}, f, indent=2)
