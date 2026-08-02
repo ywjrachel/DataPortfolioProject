@@ -49,7 +49,7 @@ from pyspark.sql import SparkSession
 
 api_url = "https://schedules.searates.com/api/v2/schedules/by-points" 
 headers = {
-    'X-API-KEY': 'K-58F0B6F6-4B75-4666-A729-70A28D226AF0',
+    'X-API-KEY': 'hidden',
     'Content-Type' : 'application/json'
 }
 
